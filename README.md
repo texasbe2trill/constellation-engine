@@ -132,7 +132,7 @@ Edges in the dependency graph are defined as:
 src → dst  means  "src depends on dst"
 ```
 
-When `dst` fails, `src` becomes impacted. This simple semantic enables deterministic propagation analysis.
+Failures travel from `dst` back to `src` when the edge carries that failure type. See [dependency direction and failure propagation](docs/design-decisions.md) for the rules and a worked example.
 
 ### Project Structure
 ```
