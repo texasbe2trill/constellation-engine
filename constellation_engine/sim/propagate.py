@@ -16,7 +16,7 @@ def propagate_failure(
     Deterministically propagate a failure through the dependency graph.
 
     Rules (v0):
-    - DOWN propagates through all outgoing edges
+    - DOWN propagates through all incoming edges
     - DEGRADED propagates only through HARD dependencies
     - LATENCY_UP propagates only through SYNC calls
     """
